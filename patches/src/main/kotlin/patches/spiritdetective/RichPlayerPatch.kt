@@ -127,6 +127,7 @@ private class EncodedJson(val path: String, private val file: File) {
 /** Fields that describe a price or requirement, not a reward payout. */
 private val COST_CONTEXT = listOf(
     "\"cost\"", "\"lvRes\"", "\"sweep\"", "\"consume\"", "\"need\"", "\"price\"",
+    "\"skipAdCost\"",
 )
 
 private fun boost(assets: List<EncodedJson>, target: Set<Int>, logger: Logger, label: String) {
